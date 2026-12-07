@@ -15,7 +15,7 @@ async-trait = "0.1.92"
 base64 = "0.23.1"
 block2 = "0.6"
 chrono = { version = "0.4.45", features = ["serde"] }
-comrak = { version = "0.59.0", default-features = false }
+comrak = { version = "1.2.0", default-features = false }
 dioxus = { version = "0.7.10", features = ["desktop"] }
 dirs = "7.0.0"
 humantime = "2.4.0"
